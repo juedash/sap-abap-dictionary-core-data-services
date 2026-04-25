@@ -1,0 +1,11 @@
+@EndUserText.label: 'Department Query (Access Control)'
+@MappingRole: true
+define role Z618_C_DEPARTMENTQUERY {
+    grant
+        select
+            on
+                Z618_C_DEPARTMENTQUERY
+                    where
+                        inheriting conditions from entity Z618_R_DEPARTMENT;
+                        
+}
